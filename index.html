@@ -14,19 +14,27 @@
                 <img src="./asset/img1.png" alt="Selar">
             </div>
 
-            <nav class="nav-links">
+            <div class="menu-btn" id="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        
+            <nav class="nav-links" id="nav-links">
                 <a href="#">How it Works</a>
                 <a href="#">Pricing</a>
                 <a href="#">Features ▼</a>
                 <a href="#">Learn ▼</a>
                 <a href="#">Affiliate Network</a>
-            </nav>
+            
 
             <div class="right-nav">
-                <a href="#">🌐 EN ▼</a>
+                <a href="#"><img src="./asset/download44 (1).png" alt=""> EN ▼</a>
                 <a href="#">Log In</a>
                 <button>Start Selling</button>
             </div>
+            </nav>
+            
 
         </header>
 
@@ -502,7 +510,7 @@
 
         <button class="language"><img src="./asset/earthh.png" alt=""> EN <img src="./asset/arrorr.png" alt=""></button>
         <p>
-            © 2026 Selar. All Rights<br> Reserved.
+            &copy; 2026 Selar. All Rights<br> Reserved.
         </p>
     </div>
 
@@ -550,5 +558,17 @@
         <a href="">Copyright Policy</a>
     </div>
 </footer>
+
+ <script>
+
+        const menuBtn = document.getElementById("menu-btn");
+        const navLinks = document.getElementById("nav-links");
+        menuBtn.addEventListener("click", () => {
+            menuBtn.classList.toggle("active");
+            navLinks.classList.toggle("active");
+
+        }
+    )
+    </script>
 </body>
 </html>
